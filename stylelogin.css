@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        linear-gradient(
+            to right,
+            black 0%,
+            black 10%,
+            blue 10%,
+            blue 90%,
+            black 90%,
+            black 100%
+        );
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "Times New Roman", serif;
+}
+
+.login-container {
+    background-color: white;
+
+    padding: 50px;
+
+    border-radius: 20px;
+
+    width: 450px;
+
+    text-align: center;
+}
+
+.login-container h1 {
+    margin-bottom: 30px;
+
+    font-size: 50px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+input {
+    padding: 15px;
+
+    font-size: 20px;
+
+    border-radius: 10px;
+
+    border: 2px solid gray;
+}
+
+button {
+    padding: 15px;
+
+    font-size: 22px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: blue;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.message {
+    margin-top: 20px;
+
+    color: red;
+
+    font-size: 20px;
+}
+
+.register-link {
+    margin-top: 25px;
+
+    font-size: 20px;
+}
+
+.register-link a {
+    color: blue;
+
+    text-decoration: none;
+}
+
+.back-button {
+
+    position: absolute;
+
+    top: 20px;
+
+    left: 20px;
+
+    padding: 15px 25px;
+
+    background-color: white;
+
+    color: blue;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+
+    border: 3px solid white;
+}
+
+.back-button:hover {
+
+    background-color: blue;
+
+    color: white;
+
+    border: 3px solid white;
+
+    transform: scale(1.05);
+}

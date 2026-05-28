@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        linear-gradient(to bottom, white 0%, white 2%, transparent 2%),
+        linear-gradient(
+            to right,
+            black 0%,
+            black 10%,
+            blue 10%,
+            blue 90%,
+            black 90%,
+            black 100%
+        );
+
+    min-height: 100vh;
+    font-family: "Times New Roman", serif;
+    color: white;
+}
+
+.headerhitsongs {
+    text-align: center;
+    font-size: clamp(70px, 10vw, 160px);
+    color: black;
+    margin-top: 10px;
+}
+
+.songs-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 140px;
+    padding: 100px 0;
+}
+
+.song {
+    text-align: center;
+    max-width: 900px;
+}
+
+.song img {
+    width: 320px;
+    height: 320px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+    border: 4px solid white;
+
+    margin-bottom: 30px;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+.song img:hover {
+    transform: scale(1.05);
+}
+
+.lyrics {
+    font-size: 20px;
+    line-height: 1.0;
+    white-space: pre-line;
+}
+
+.back-button {
+    position: fixed;
+
+    top: 20px;
+    right: 20px;
+
+    padding: 12px 28px;
+
+    background-color: white;
+    color: black;
+
+    text-decoration: none;
+
+    font-size: 24px;
+    font-family: "Times New Roman", serif;
+
+    border-radius: 12px;
+
+    border: 3px solid white;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        border-color 0.3s ease;
+
+    z-index: 1000;
+}
+
+.back-button:hover {
+    background-color: blue;
+
+    color: white;
+
+    border-color: blue;
+
+    transform: scale(1.08);
+}

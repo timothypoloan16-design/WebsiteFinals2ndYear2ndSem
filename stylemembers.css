@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        linear-gradient(to bottom, white 0%, white 5%, transparent 5%),
+        linear-gradient(
+            to right,
+            black 0%,
+            black 10%,
+            blue 10%,
+            blue 90%,
+            black 90%,
+            black 100%
+        );
+
+    min-height: 100vh;
+    font-family: "Times New Roman", serif;
+    color: white;
+}
+
+.headermembers {
+    text-align: center;
+    font-size: clamp(70px, 10vw, 160px);
+    color: black;
+    margin-top: 10px;
+}
+
+.members-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 0;
+    gap: 120px;
+}
+
+.member {
+    text-align: center;
+    max-width: 700px;
+}
+
+.member img {
+    width: 320px;
+    height: 420px;
+    object-fit: cover;
+
+    border-radius: 15px;
+    border: 4px solid white;
+
+    transition: transform 0.3s ease;
+}
+
+.member img:hover {
+    transform: scale(1.05);
+}
+
+.name {
+    margin-top: 15px;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.role {
+    margin-top: 10px;
+    font-size: 26px;
+    line-height: 1.5;
+}
+
+.back-button {
+    position: fixed;
+
+    top: 20px;
+    right: 20px;
+
+    padding: 12px 28px;
+
+    background-color: white;
+    color: black;
+
+    text-decoration: none;
+
+    font-size: 24px;
+    font-family: "Times New Roman", serif;
+
+    border-radius: 12px;
+
+    border: 3px solid white;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        border-color 0.3s ease;
+
+    z-index: 1000;
+}
+
+.back-button:hover {
+    background-color: blue;
+
+    color: white;
+
+    border-color: blue;
+
+    transform: scale(1.08);
+}
